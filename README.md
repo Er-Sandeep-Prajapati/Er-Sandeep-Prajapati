@@ -22,9 +22,10 @@ I am a Civil and Structural Design Engineer specializing in structural analysis,
 ---
 
 ### 🛠️ Engineering & Software Stack
-* **Analysis & Design:** STAAD.Pro, ETABS
-* **Drafting & BIM:** AutoCAD, Revit Architecture
-* **Standards & Codes:** IS 456, IS 800, IS 13920, IS 1343, IS 875
+* **Analysis & Design:** STAAD.Pro, ETABS, RCDC, SAFE, Tekla
+* **Drafting & BIM:** AutoCAD, Revit Architecture, Revit Structure, Navisworks
+* **Standards & Codes:** IS:456, IS:800, IS:13920, IS:1343, IS:875
+5
 
 ---
 
