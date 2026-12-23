@@ -17,7 +17,7 @@ I am a Civil and Structural Design Engineer specializing in structural analysis,
 ### 🎓 Education
 * **M.Tech (Structural Engineering)** — Kurukshetra University *(2021–2023)*
 * **B.Tech (Civil Engineering)** — Dr. A.P.J. Abdul Kalam Technical University (AKTU) *(2017-2020)*
-* **Diploma (Civil Engineering)** — Government Polytechnic Ghaziabad (BTEUP)*(2013-2016)*
+* **Diploma (Civil Engineering)** — Government Polytechnic Ghaziabad (BTEUP) *(2013-2016)*
 
 ---
 
